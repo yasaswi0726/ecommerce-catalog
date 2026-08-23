@@ -8,7 +8,7 @@ const products = [
         name: "Laptop",
         price: 55000,
         category: "electronics",
-        image: "images/Screenshot 2026-08-23 174909.png",
+        image: "Screenshot 2026-08-23 174909.png",
         description: "Powerful laptop for study and professional work."
     },
 
@@ -17,7 +17,7 @@ const products = [
         name: "Smartphone",
         price: 25000,
         category: "electronics",
-        image: "images/Screenshot 2026-08-23 174941.png",
+        image: "Screenshot 2026-08-23 174941.png",
         description: "Modern smartphone with powerful performance."
     },
 
@@ -26,7 +26,7 @@ const products = [
         name: "Headphones",
         price: 3000,
         category: "accessories",
-        image: "images/Screenshot 2026-08-23 175002.png",
+        image: "Screenshot 2026-08-23 175002.png",
         description: "Wireless headphones with clear sound quality."
     },
 
@@ -35,7 +35,7 @@ const products = [
         name: "Smart Watch",
         price: 5000,
         category: "accessories",
-        image: "images/Screenshot 2026-08-23 175030.png",
+        image: "Screenshot 2026-08-23 175030.png",
         description: "Smart watch with useful everyday features."
     }
 ];
